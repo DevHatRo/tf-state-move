@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.4](https://github.com/DevHatRo/tf-state-move/compare/v1.1.3...v1.1.4) (2026-12-31)
+
+
+### Miscellaneous
+
+* remove dependabot ([a2a1b0c](https://github.com/DevHatRo/tf-state-move/commit/a2a1b0cf44c376c83cafd7c1104545ce9c12320d))
+
 ## [1.1.3](https://github.com/DevHatRo/tf-state-move/compare/v1.1.2...v1.1.3) (2026-11-25)
 
 
